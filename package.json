@@ -1,0 +1,27 @@
+{
+  "name": "visite-guinee",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace @visite-guinee/api",
+    "build:api": "npm run build --workspace @visite-guinee/api",
+    "start:api": "npm run start --workspace @visite-guinee/api",
+    "test:api": "npm run test --workspace @visite-guinee/api",
+    "dev:web": "npm run dev --workspace @visite-guinee/web",
+    "build:web": "npm run build --workspace @visite-guinee/web",
+    "test:web": "npm run test --workspace @visite-guinee/web",
+    "test": "npm run test:api && npm run test:web"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "argon2@0.41.1": true,
+    "sharp@0.35.6": true,
+    "esbuild@0.25.12": true,
+    "esbuild@0.28.2": true
+  }
+}
